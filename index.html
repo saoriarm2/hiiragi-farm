@@ -55,6 +55,14 @@ h1{left:calc(var(--u)*44);top:calc(var(--u)*94);width:calc(var(--u)*214)}h1 img{
 .tabs .igm{width:44px;justify-content:center;margin:0 -10px;transition:color .2s}.tabs .igm::after{display:none}.tabs .igm:hover{color:var(--red)}.igm svg{width:24px;flex:none}
 @media(max-width:385px){.logo{gap:8px;top:16px}.logo img:first-child{width:50px}.logo span{width:98px;font-size:9px}}
 @media(max-width:900px){.igm svg{width:22px}}@media(min-width:701px) and (max-width:780px){.tabs{gap:9px;right:158px}.tabs a{font-size:12.5px;letter-spacing:0}}@media(max-width:359px){.tabs{left:12px;right:12px}.tabs a{font-size:12px;letter-spacing:0}}
+/* 歩いたり笑ったりするキャラクター */
+.kid{display:block;position:relative;aspect-ratio:440/633;cursor:pointer;-webkit-tap-highlight-color:transparent}.kf,.kb{position:absolute;inset:0;transform-origin:50% 95%}.kid img{position:absolute;inset:0;width:100%;height:100%}.kn,.kw{opacity:0}
+.kid.big{width:46%}.kid.walker{position:absolute;left:0;top:0;width:92px;margin:-96px 0 0 -46px;transform:translateX(50vw)}
+.kn{animation:kn 4.6s infinite}@keyframes kn{0%,95%,100%{opacity:0}96%,99%{opacity:1}}
+.laugh .kw{opacity:1}.laugh .kn{animation:none}.laugh .kb{animation:kh .34s ease-in-out infinite alternate}@keyframes kh{from{transform:rotate(-1.6deg)}to{transform:translateY(1.4%) rotate(1.8deg)}}
+.walk .kl{animation:ks .76s linear infinite}.walk .kr{animation:ks .76s linear -.38s infinite}.walk .kb{animation:kd .38s ease-in-out infinite}
+@keyframes ks{0%{transform:translate(-2.5%,0)}50%{transform:translate(2.5%,0)}72%{transform:translate(0,-3.6%) rotate(-5deg)}90%{transform:translate(-3%,-1.4%) rotate(3deg)}100%{transform:translate(-2.5%,0)}}@keyframes kd{0%,100%{transform:translateY(1.3%) rotate(.9deg)}50%{transform:rotate(-.9deg)}}
+@media(max-width:700px){.kid.walker{width:74px;margin:-86px 0 0 -37px}}
 </style>
 <main id="home"><div class="nw"><b>お知らせ<span class="en">NEWS</span></b><time>2026.11.20</time><a class="nl" href="#tayori-season">今シーズンの収穫販売は終了いたしました。</a><a href="#tayori">一覧へ</a></div>
 <style>
@@ -66,7 +74,7 @@ h1{left:calc(var(--u)*44);top:calc(var(--u)*94);width:calc(var(--u)*214)}h1 img{
 .note{text-align:center;font-size:13px;padding:0 20px 70px}
 @media(max-width:760px){.us{grid-template-columns:1fr auto;gap:44px 20px;padding:0 24px}.ph{grid-column:1/3;width:min(82%,400px);margin:auto}.us h2{order:2}.us>div:nth-child(2){align-self:start}}
 </style>
-<section class="us" id="us"><div class="ph solo"><img src="img/chara.webp" alt="柊ファームのキャラクター"></div>
+<section class="us" id="us"><div class="ph solo"><span class="kid big" role="img" aria-label="柊ファームのキャラクター"><span class="kf"><img class="kl" src="img/kid-l.webp" alt=""><img class="kr" src="img/kid-r.webp" alt=""><span class="kb"><img src="img/kid-body.webp" alt=""><img class="kn" src="img/kid-blink.webp" alt=""><img class="kw" src="img/kid-laugh.webp" alt=""></span></span></span></div>
 <div><p class="ld">家族みんなが<br>思わず笑顔になる<br>トマトを届けたい。</p><p>熊本・阿蘇の大自然に囲まれた、柊ファーム。雄大な山々、澄んだ空気、降り注ぐ太陽。豊かな自然の恵みを受けながら、日々トマトを育てています。</p></div><h2>わたしたちのこと<span class="en">ABOUT US</span></h2></section>
 <style>
 .us.r{grid-template-columns:auto 5fr 5fr}.us.r h2 .en{margin:0 12px 0 0}.us.r .ph .s{right:auto;left:-9%}.ph .s.p{background:var(--bg);padding:8px;width:38%}.ph .s.p img{width:100%;height:100%;object-fit:cover;border-radius:50%/45% 45% 55% 55%}.us.r>h2{order:0}
@@ -93,7 +101,7 @@ h1{left:calc(var(--u)*44);top:calc(var(--u)*94);width:calc(var(--u)*214)}h1 img{
 </style>
 <main id="v-process" hidden><h2 class="pt"><img src="img/made.svg" alt="トマトができるまで"><span class="en">PROCESS</span></h2><p>土づくりから出荷まで、トマトと向き合う毎日をご紹介します。</p><section class="ps" id="ps-soil"><div class="im"><img src="img/p-soil.webp" alt="ハウスの土をくわで耕すようす"><div class="ci"><img src="img/c-soil.webp" alt="きれいに整えたハウスのうね"></div></div><div class="tx"><b>1</b><h3>土づくり</h3><p class="ld">おいしいトマトは、<br>土から。</p><p>植える前に畑をていねいに耕し、自然由来の肥料を混ぜて、根がのびのび張れるふかふかの土に整えます。</p></div></section><section class="ps" id="ps-seed"><div class="im"><img src="img/p-seed.webp" alt="トマトの苗を両手で土に植えるようす"><div class="ci"><img src="img/c-seed.webp" alt="ポットで育つトマトの苗"></div></div><div class="tx"><b>2</b><h3>苗の管理</h3><p class="ld">元気な苗だけを、<br>一本ずつ。</p><p>葉の色がよく、茎のしっかりした苗を選びます。準備のできたハウスに植えて、根づくまで毎日見守ります。</p></div></section><section class="ps" id="ps-care"><div class="im"><img src="img/p-care.webp" alt="ハウスでトマトの葉を手入れする後ろ姿" style="object-position:50% 12%"><div class="ci"><img src="img/c-care.webp" alt="黄色いトマトの花"></div></div><div class="tx"><b>3</b><h3>毎日のお世話</h3><p class="ld">今日の調子を、<br>毎日たしかめる。</p><p>水やり、わき芽かき、葉の手入れ。トマトの様子は日ごとに変わるので、ハウスをまわって一本ずつ見ていきます。</p></div></section><section class="ps" id="ps-harvest"><div class="im"><img src="img/p-vine.webp" alt="枝で赤く色づいたトマト"><div class="ci"><img src="img/c-harvest.webp" alt="赤いトマトを手で摘むところ"></div></div><div class="tx"><b>4</b><h3>収穫</h3><p class="ld">赤く色づいたら、<br>朝のうちに。</p><p>傷つけないように、<i>ひとつずつ</i>手で摘みとります。</p></div></section><section class="ps" id="ps-ship"><div class="im"><img src="img/p-box.webp" alt="柊ファームの箱に入ったトマト"><div class="ci"><img src="img/c-ship.webp" alt="トマトを箱につめる手元"></div></div><div class="tx"><b>5</b><h3>出荷</h3><p class="ld">柊ファームの箱で、<br>阿蘇から。</p><p>傷や大きさを見ながら選び、手作業で箱につめて送り出します。</p></div></section><a class="buy" href="https://www.tabechoku.com/products/244292" target="_blank" rel="noopener"><span>柊ファームのトマトを、ご家庭へ。<small class="en">ONLINE SHOP</small></span><em><svg viewBox="0 0 24 24" fill="none" stroke="#d3122f" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l2.600 12H19M5.600 6H22l-2 7H7"/><circle cx="9" cy="19" r="1.400"/><circle cx="17.500" cy="19" r="1.400"/></svg>トマトを買う</em></a></main>
 <main id="v-tayori" hidden><h2 class="pt">農園だより<span class="en">NEWS</span></h2><div id="tv"></div></main>
-<footer class="ft" id="contact"><img class="bx" src="img/chara.webp" alt=""><h2>お問い合わせ<span class="en">CONTACT</span></h2><img class="nm" src="img/name.svg" alt="柊ファーム"><p>熊本県阿蘇市永草1-24</p><a class="ig" href="https://www.instagram.com/hiiragi__6/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#2b2320" stroke-width="2.6"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r=".6"/></svg>Instagram</a><div class="fl"><a href="#us">農園概要</a><a href="#tomato">トマトのこと</a><a href="#process">トマトができるまで</a><a href="#tayori">農園だより</a></div><small>写真の一部はイメージです。<br>© 柊ファーム</small></footer>
+<footer class="ft" id="contact"><span class="kid walker" role="img" aria-label="歩くキャラクター"><span class="kf"><img class="kl" src="img/kid-l.webp" alt=""><img class="kr" src="img/kid-r.webp" alt=""><span class="kb"><img src="img/kid-body.webp" alt=""><img class="kn" src="img/kid-blink.webp" alt=""><img class="kw" src="img/kid-laugh.webp" alt=""></span></span></span><h2>お問い合わせ<span class="en">CONTACT</span></h2><img class="nm" src="img/name.svg" alt="柊ファーム"><p>熊本県阿蘇市永草1-24</p><a class="ig" href="https://www.instagram.com/hiiragi__6/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#2b2320" stroke-width="2.6"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r=".6"/></svg>Instagram</a><div class="fl"><a href="#us">農園概要</a><a href="#tomato">トマトのこと</a><a href="#process">トマトができるまで</a><a href="#tayori">農園だより</a></div><small>写真の一部はイメージです。<br>© 柊ファーム</small></footer>
 <script>{
 /* 農園だよりの記事。新しいものを上に足します。photo に画像の場所を入れると写真が出ます。text が空の間は、一覧にタイトルだけ出ます */
 const arts=[
@@ -112,5 +120,27 @@ function show(){
 }
 addEventListener('hashchange',show);show();
 const sc=()=>document.body.classList.toggle('sc',scrollY>40);addEventListener('scroll',sc,{passive:true});sc();
+
+/* キャラクター：タップで笑う。下の子は丘の上を行ったり来たりして、ときどき笑う */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,big=document.querySelector('.kid.big'),wk=document.querySelector('.walker'),ft=$('contact');
+const laugh=(k,ms=2200)=>{k.classList.add('laugh');clearTimeout(k.t);k.t=setTimeout(()=>k.classList.remove('laugh'),ms)};
+big.onclick=()=>laugh(big);
+if(!calm)setInterval(()=>laugh(big,1900),6500);
+let x=.5,dir=-1,stop=0,goal=.3,last=0,seen=false;
+const put=()=>{const w=ft.clientWidth,c=w/2,ry=w<=700?44:90,n=(x*w-c)/c,y=ry*(1-Math.sqrt(Math.max(0,1-n*n)));wk.style.transform=`translate(${x*w}px,${y}px)`;wk.firstChild.style.transform=dir>0?'scaleX(-1)':''};
+const rest=ms=>{stop=performance.now()+ms;wk.classList.remove('walk');laugh(wk,ms-300)};
+wk.onclick=()=>rest(2300);
+function step(t){
+  if(!seen)return;
+  const dt=Math.min(50,t-last);last=t;
+  if(t>stop){
+    if(!wk.classList.contains('walk'))dir=goal>x?1:-1;
+    wk.classList.remove('laugh');wk.classList.add('walk');x+=dir*dt*.05/ft.clientWidth;
+    if((goal-x)*dir<=0){rest(2400);goal=x<.5?.55+Math.random()*.33:.12+Math.random()*.33}
+  }
+  put();requestAnimationFrame(step)
+}
+put();addEventListener('resize',put);
+if(!calm)new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!seen){seen=true;last=performance.now();requestAnimationFrame(step)}else if(!v)seen=false}).observe(ft);
 }</script>
 </body></html>
