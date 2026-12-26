@@ -46,6 +46,13 @@ h1{left:calc(var(--u)*44);top:calc(var(--u)*94);width:calc(var(--u)*214)}h1 img{
 <h1><img src="img/title.svg" alt="Asoから世界中へ Let’s GO!"></h1>
 <div class="side">Hiragi Farm from Aso</div>
 </div>
+<style>
+/* 「トマトを買う」は画面についてくる */
+.hero>.cart{position:fixed;z-index:20;right:calc(max(0px,(100vw - 1360px)/2) + var(--u)*13 + 7px);box-shadow:0 0 0 5px var(--bg),0 0 0 7px var(--red);transition:top .3s,transform .25s}.sc .hero>.cart{top:23px}
+.tabs{right:calc(var(--u)*13 + 186px)}
+@media(min-width:701px) and (max-width:900px){.tabs{right:174px;gap:12px}.hero>.cart{right:20px}}
+@media(max-width:700px){.tabs{right:18px}.hero>.cart{right:20px}.sc .hero>.cart{top:20px}}
+</style>
 <main id="home"><div class="nw"><b>お知らせ<span class="en">NEWS</span></b><time>2026.11.20</time><a class="nl" href="#tayori-season">今シーズンの収穫販売は終了いたしました。</a><a href="#tayori">一覧へ</a></div>
 <style>
 .us{scroll-margin-top:60px;position:relative;max-width:1180px;margin:clamp(110px,13vw,190px) auto;padding:0 5vw;display:grid;grid-template-columns:5fr 5fr auto;gap:clamp(30px,6vw,90px);align-items:center}
@@ -101,5 +108,6 @@ function show(){
   e?e.scrollIntoView({behavior:q?'instant':'smooth'}):scrollTo({top:0,behavior:'instant'});
 }
 addEventListener('hashchange',show);show();
+const sc=()=>document.body.classList.toggle('sc',scrollY>40);addEventListener('scroll',sc,{passive:true});sc();
 }</script>
 </body></html>
