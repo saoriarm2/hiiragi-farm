@@ -126,13 +126,15 @@ b.nb{display:block;height:auto;line-height:0;margin:0 0 12px}#home b.nb img,#v-p
 /* 「トマトができるまで」：画面に入ったら、文字が1つずつ出る */
 .td{display:block;width:min(76vw,480px);height:auto;margin:auto;overflow:visible}.td g{transform-box:fill-box;transform-origin:50% 100%;opacity:0}
 .td.in g{opacity:1;animation:tA .62s cubic-bezier(.3,1.5,.5,1) var(--d) both}.td.in .z{animation:tA .62s cubic-bezier(.3,1.5,.5,1) var(--d) both,tX .7s ease-in-out calc(var(--d) + .6s)}
+/* 農園だよりの記事 */
+.rd p{word-break:auto-phrase}.rd p+p{margin-top:1.1em}
 /* うすい足あと */
 body{position:relative}.tr{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:clip}.sub .tr{display:none}.tr svg{position:absolute;left:0;top:0;width:100%;height:100%;fill:#e0a994}.tr svg>g{opacity:0;transition:opacity .7s}.tr svg>g.on{opacity:.3}
 </style>
 <button class="mb" id="mb" aria-label="メニューを開く" aria-expanded="false" aria-controls="mn"><i></i><i></i><i></i></button>
 <nav class="mn" id="mn" aria-label="スマホ用メニュー"><ul><li><a href="#us">農園概要<span class="en">ABOUT</span></a></li><li><a href="#tomato">トマトのこと<span class="en">TOMATO</span></a></li><li><a href="#process">トマトができるまで<span class="en">PROCESS</span></a></li><li><a href="#tayori">農園だより<span class="en">NEWS</span></a></li><li><a href="#contact">お問い合わせ<span class="en">CONTACT</span></a></li></ul><a class="mbuy" href="https://www.tabechoku.com/products/244292" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.700" stroke-linejoin="round" stroke-linecap="round"><path d="M1.500 2.500h3l3 13h12M5.500 6h17l-2.300 7H7M10 6l.8 7M14 6v7M18 6l-.8 7M6 9.500h15"/><circle cx="9" cy="19.500" r="1.500" fill="#fff"/><circle cx="18" cy="19.500" r="1.500" fill="#fff"/></svg><span>オンライン</span></a><a class="igm" href="https://www.instagram.com/hiiragi__6/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r=".7" fill="currentColor" stroke-width=".8"/></svg>Instagram</a></nav>
 <div class="tr" aria-hidden="true"><svg id="trs"></svg></div>
-<main id="home"><div class="nw"><b>お知らせ<span class="en">NEWS</span></b><time>2026.11.20</time><a class="nl" href="#tayori-season">今シーズンの収穫販売は終了いたしました。</a><a href="#tayori">一覧へ</a></div>
+<main id="home"><div class="nw"><b>お知らせ<span class="en">NEWS</span></b><time id="nt">2026.12.26</time><a class="nl" id="nl" href="#tayori-homepage">ホームページができました。</a><a href="#tayori">一覧へ</a></div>
 <style>
 .us{scroll-margin-top:96px;position:relative;max-width:1180px;margin:clamp(110px,13vw,190px) auto;padding:0 5vw;display:grid;grid-template-columns:5fr 5fr auto;gap:clamp(30px,6vw,90px);align-items:center}
 .ph{position:relative;aspect-ratio:3/3.700}.ph>img:first-child{width:100%;height:100%;object-fit:cover;object-position:50% 0;border-radius:50%/45% 45% 55% 55%}
@@ -175,6 +177,7 @@ body{position:relative}.tr{position:absolute;inset:0;z-index:-1;pointer-events:n
 <script>{
 /* 農園だよりの記事。新しいものを上に足します。photo に画像の場所を入れると写真が出ます。text が空の間は、一覧にタイトルだけ出ます */
 const arts=[
+{id:'homepage',date:'2026.12.26',title:'ホームページができました。',photo:'img/top.webp',text:['柊ファームのホームページができました。','わたしたちのことや、トマトのこと、トマトができるまでの様子を、写真と一緒にご紹介しています。','ページのいちばん下では、トマトの靴をはいた男の子が畑を歩いています。遠くの丘にいる牛と羊も、ぜひ見つけてみてください。','この「農園だより」では、畑の様子や阿蘇の季節、トマトの販売のお知らせをお届けしていきます。','これからも、柊ファームをよろしくお願いいたします。']},
 {id:'season',date:'2026.11.20',title:'今シーズンの収穫販売は終了いたしました。',photo:'img/p-box.webp',text:['今シーズンの収穫と販売は、終了いたしました。','柊ファームのトマトをお選びいただき、ありがとうございました。','来シーズンの販売が決まりましたら、このページでお知らせします。']},
 {id:'letter',date:'2026.10.10',title:'お客様よりお手紙をいただきました。',photo:'',text:[]},
 {id:'aso',date:'2026.09.28',title:'最近の阿蘇をお届けします。',photo:'',text:[]}
@@ -209,6 +212,7 @@ const mo=v=>{document.body.classList.toggle('mo',v);$('mb').setAttribute('aria-e
 $('mb').onclick=()=>mo(!document.body.classList.contains('mo'));$('mn').onclick=e=>{if(e.target.closest('a'))mo(false)};
 addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('mo')){mo(false);$('mb').focus()}});matchMedia('(min-width:701px)').onchange=()=>mo(false);
 {const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.7});document.querySelectorAll('.td').forEach(e=>io.observe(e))}
+{const n=arts.find(a=>a.text.length);if(n){$('nt').textContent=n.date;$('nl').textContent=n.title;$('nl').href='#tayori-'+n.id}}
 const sc=()=>document.body.classList.toggle('sc',scrollY>40);addEventListener('scroll',sc,{passive:true});sc();
 
 /* キャラクター：タップで笑う。下の子は畑を行ったり来たりして、ときどき笑う */
