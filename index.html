@@ -40,7 +40,7 @@ h1{left:calc(var(--u)*44);top:calc(var(--u)*94);width:calc(var(--u)*214)}h1 img{
 </style>
 <div class="w hero"><div class="rl"></div><div class="rr"></div>
 <a class="logo" href="#top"><img src="img/chara.webp" alt=""><span><img src="img/name.svg" alt="柊ファーム">HIRAGI FARM</span></a>
-<nav class="tabs" aria-label="メニュー"><a href="#us">農園概要</a><a href="#tomato">トマトのこと</a><a href="#tayori">農園だより</a><a href="#contact">お問い合わせ</a></nav>
+<nav class="tabs" aria-label="メニュー"><a href="#us">農園概要</a><a href="#tomato">トマトのこと</a><a href="#tayori">農園だより</a><a href="#contact">お問い合わせ</a><a class="igm" href="https://www.instagram.com/hiiragi__6/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r=".7" fill="currentColor" stroke-width=".8"/></svg></a></nav>
 <a class="cart" href="https://www.tabechoku.com/products/244292" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.700" stroke-linejoin="round" stroke-linecap="round"><path d="M1.500 2.500h3l3 13h12M5.500 6h17l-2.300 7H7M10 6l.8 7M14 6v7M18 6l-.8 7M6 9.500h15"/><circle cx="9" cy="19.500" r="1.500" fill="#fff"/><circle cx="18" cy="19.500" r="1.500" fill="#fff"/></svg><span>トマトを買う</span></a>
 <img class="pic" src="img/top.webp" alt="阿蘇の山を背に、箱いっぱいに入った柊ファームのトマト">
 <h1><img src="img/title.svg" alt="Asoから世界中へ Let’s GO!"></h1>
@@ -52,6 +52,9 @@ h1{left:calc(var(--u)*44);top:calc(var(--u)*94);width:calc(var(--u)*214)}h1 img{
 .tabs{right:calc(var(--u)*13 + 186px)}
 @media(min-width:701px) and (max-width:900px){.tabs{right:174px;gap:12px}.hero>.cart{right:14px}}
 @media(max-width:700px){.tabs{right:18px}.hero>.cart{right:14px}.sc .hero>.cart{top:14px}}
+.tabs .igm{width:44px;justify-content:center;margin:0 -10px;transition:color .2s}.tabs .igm::after{display:none}.tabs .igm:hover{color:var(--red)}.igm svg{width:24px;flex:none}
+@media(max-width:385px){.logo{gap:8px;top:16px}.logo img:first-child{width:50px}.logo span{width:98px;font-size:9px}}
+@media(max-width:900px){.igm svg{width:22px}}@media(min-width:701px) and (max-width:780px){.tabs{gap:9px;right:158px}.tabs a{font-size:12.5px;letter-spacing:0}}@media(max-width:359px){.tabs{left:12px;right:12px}.tabs a{font-size:12px;letter-spacing:0}}
 </style>
 <main id="home"><div class="nw"><b>お知らせ<span class="en">NEWS</span></b><time>2026.11.20</time><a class="nl" href="#tayori-season">今シーズンの収穫販売は終了いたしました。</a><a href="#tayori">一覧へ</a></div>
 <style>
